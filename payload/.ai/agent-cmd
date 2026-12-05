@@ -7,5 +7,5 @@
 # Uncomment one and adapt it to your setup. A headless agent cannot ask for
 # permission, so it needs to be allowed to edit files and to run your checks.
 #
-# claude -p {prompt} --permission-mode acceptEdits --allowedTools "Bash(.ai/bin/aiw *)" "Bash(git *)"
+# claude -p {prompt} --permission-mode acceptEdits --allowedTools "Bash(.ai/bin/aiw *)" "Bash(git diff *)" "Bash(git status *)" "Bash(git log *)"
 # claude -p {prompt} --permission-mode auto

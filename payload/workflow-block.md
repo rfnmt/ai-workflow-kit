@@ -8,5 +8,6 @@ Work in this repo runs through task files in `.ai/tasks/`.
 - To work a task, follow `.ai/prompts/run.md`.
 - Before handing off: `.ai/bin/aiw verify` must pass and the Handoff section must be filled in.
 - Stop and ask instead of guessing when `.ai/WORKFLOW.md` says to. Risk tiers are in `.ai/RISK.md`.
+- Never stage, commit, push or create/switch branches unless told to; leave changes uncommitted in the current branch.
 - Do not write summary or design documents unless the spec asks for them.
 <!-- ai-workflow:end -->

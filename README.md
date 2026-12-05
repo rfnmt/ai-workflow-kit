@@ -36,7 +36,7 @@ Then, once per project:
 |---|---|---|
 | 1. Request | `/task-spec add rate limiting to login` | Reads the code, writes the spec, sets it to *needs me* |
 | 2. Approve (about a minute) | `aiw show 4`, then `aiw approve 4` | |
-| 3. Work | `aiw run 4` (background) or `/task-run 4` | Branch and worktree, implement, run checks until they pass, independent review, write the handoff |
+| 3. Work | `aiw run 4` (background) or `/task-run 4` | Implement on the current branch (`aiw run`: in its own worktree), run checks until they pass, independent review, write the handoff. Changes are left uncommitted for you |
 | 4. Decide | `aiw show 4`, then `aiw done 4` and merge, or `aiw reply 4 -m "..."` | Picks the task up again with your note |
 
 Between steps 2 and 4 you are free. If the agent hits one of the

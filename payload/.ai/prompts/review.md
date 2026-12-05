@@ -6,9 +6,9 @@ edit any files.
 
 ## Input
 
-The task file (`.ai/bin/aiw path <id>`) and the diff of the task's branch
-against its base (`git diff <base>...HEAD`; the base is in the task file's
-front matter).
+The task file (`.ai/bin/aiw path <id>`) and the task's uncommitted changes
+in the working tree: `git diff HEAD` for edited files, plus the new files
+that `git status --short` lists as untracked (`??`).
 
 ## Check, in this order
 
